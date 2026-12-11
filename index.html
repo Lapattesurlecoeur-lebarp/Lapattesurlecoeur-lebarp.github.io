@@ -1133,32 +1133,33 @@ footer{padding:16px 0 20px}
    - counter-sterilises     : "Chats libres stérilisés" (target: 60)
    - counter-adoptes-total  : "Chats adoptés" (target: 74)
    - counter-famille        : "Chats en famille d'accueil" (target: 8)
+
+   Champ optionnel pour chaque chat : birth:'AAAA-MM-JJ'  (date de naissance estimée)
+   Formats acceptés : '2026-06-15', '2026-06' (jour = 1er du mois) ou '2026' (1er janvier).
+   - Renseigné      -> l'âge (ex. "3 mois", "2 ans") s'affiche automatiquement
+                       sur la carte et sur la fiche, et se met à jour chaque jour.
+   - Non renseigné  -> rien n'est affiché.
+   Exemple : {name:'Buzz', age:'chaton', birth:'2026-07-01', gender:'♂', ...}
    ============================================================ */
 const cats = [
-  {name:'Buzz', age:'chaton', gender:'♂', species:'Chat européen', color:'Tigré Brun et Blanc', urgent:false, fiv:false, soon:false, reserved:false, area:'Le Barp',
+  {name:'Buzz', age:'chaton', birth:'2026-04-15', gender:'♂', species:'Chat européen', color:'Tigré Brun et Blanc', urgent:false, fiv:false, soon:false, reserved:false, area:'Le Barp',
    photos:['ANIMAUX/Buzz/Buzz_1.jpg', 'ANIMAUX/Buzz/Buzz_2.jpg', 'ANIMAUX/Buzz/Buzz_3.jpg', 'ANIMAUX/Buzz/Buzz_4.jpg'],
 /* ============================================================
    video:'https://www.youtube.com/watch?v=J---aiyznGQ',
    ============================================================ */
    race:'Européen Tigré Brun et Blanc', desc:"Buzz a été trappé avec son sœur Brume (également à l'adoption) à Chantier mi-juillet.<Br><Br>Un peu réservé quand il ne connait pas mais très vite une fois rassuré il vient ronronner et se frotter pour montrer qu'il est là.<Br><Br>Il adore jouer seul ou avec ses copains, un peu espiègle aussi.<Br><Br>Il est très affectueux et adore partager de tendres moments de câlins et activer sa boite à ronrons.<Br><Br>Il n'attends plus que sa famille pour la vie.<Br><Br>"},
-  {name:'Belette', age:'chaton', gender:'♀', species:'Chat européen', color:'Noir', urgent:false, fiv:false, soon:false, reserved:true, area:'Le Barp',
-   photos:['ANIMAUX/Belette/Belette_1.jpg', 'ANIMAUX/Belette/Belette_2.jpg', 'ANIMAUX/Belette/Belette_3.jpg'],
-   race:'Européen Noir', desc:"Cette jolie petite demoiselle est une chatonne espiègle, joueuse et indépendante. Elle aime découvrir son environnement et vivre ses petites aventures à son rythme, avec un caractère bien à elle.<Br><Br>D'abord un peu réservée, elle prend progressivement confiance et commence à révéler une personnalité pleine de malice. Elle apprécie de plus en plus la présence humaine et lorsqu'arrive l'heure des calins, elle ne boude pas son plaisir.<Br><Br>Elle aura besoin d'une famille douce, patiente et bienveillante qui saura respecter son rythme et lui laisser le temps de s'épanouir pleinement.<Br><Br>Une petite minette pleine de potentiel qui ne demande qu'à continuer à prendre confiance"},
-  {name:'Bayley', age:'chaton', gender:'♀', species:'Chat européen', color:'Noir', urgent:false, fiv:false, soon:false, reserved:true, area:'Le Barp',
-   photos:['ANIMAUX/Bayley/Bayley_1.jpg', 'ANIMAUX/Bayley/Bayley_2.jpg', 'ANIMAUX/Bayley/Bayley_3.jpg'],
-   race:'Européen Noir', desc:"Bayley est une adorable chatonne qui se révèle être une véritable machine à ronron.<Br><Br>Elle aime venir chercher les caresses mais n'ose pas encore venir se poser sur les humains<Br><Br>Très joueuse elle adore chasser ses souris en peluche et explorer toutes les pièces de la maison.<Br><Br>"},
-  {name:'Bahia', age:'chaton', gender:'♀', species:'Chat européen', color:'Roux', urgent:false, fiv:false, soon:false, reserved:true, area:'Le Barp',
-   photos:['ANIMAUX/Bahia/Bahia_1.jpg'],
-   race:'Européen Roux', desc:"Retrouvée errante, affamée, malade et tellement fragilisée par ce qu'elle a vécu, Bahia revient doucement de loin…<Br><Br>Aujourd'hui, les nouvelles sont encourageantes ! Elle a repris du poids, prend bien son traitement et commence petit à petit à reprendre des forces. Chaque gramme repris, chaque repas avalé, chaque jour qui passe est une petite victoire. ❤️<Br><Br>Le chemin est encore long, mais Bahia s'accroche et nous montre toute sa force et son courage. Après avoir connu la faim, la maladie et l'errance, elle mérite tellement de découvrir enfin la douceur, l'amour et la sécurité.<Br><Br>Allez petite Bahia, continue de te battre… Le meilleur reste à venir. ❤️"},
-  {name:'Azalee', age:'chaton', gender:'♀', species:'Chat européen', color:'Brun', urgent:false, fiv:false, soon:true, reserved:false, area:'Le Barp',
+  {name:'Brume', age:'chaton', birth:'2026-04-01', gender:'♀', species:'Chat européen', color:'Tigré Gris et Blanc', urgent:false, fiv:false, soon:false, reserved:false, area:'Le Barp',
+   photos:['ANIMAUX/Brume/Brume_1.jpg', 'ANIMAUX/Brume/Brume_2.jpg', 'ANIMAUX/Brume/Brume_3.jpg'],
+   race:'Européen Tigré Gris et Blanc', desc:"Brume a été trappée avec son frère Buzz (également à l'adoption) à Chantier mi-juillet.<Br><Br>C'est une chatte très discrète et prudente, qui observe beaucoup son environnement avant de se lancer.<Br><Br>Elle est douce et affectueuse, apprécie le contact et adore être calinée.<Br><Br>Elle a envie de jouer et de découvrir, mais reste encore un peu réservée, comme si elle se retenait par timidité.<Br><Br>Avec du temps et un environnement rassurant, elle devrait probablement s'épanouir davantage et laisser ressortir son côté joueur et espiègle.<Br><Br>"},
+  {name:'Azalee', age:'chaton', birth:'2025-06-01',gender:'♀', species:'Chat européen', color:'Brun', urgent:false, fiv:false, soon:true, reserved:false, area:'Le Barp',
    photos:['ANIMAUX/Azalee/Azalee_1.jpg','ANIMAUX/Azalee/Azalee_2.jpg'],
    race:'Européen Brun', desc:""},
-  {name:'Billie', age:'chaton', gender:'♀', species:'Chat européen', color:'Tigré Blanc', urgent:false, fiv:false, soon:true, reserved:false, area:'Le Barp',
+  {name:'Billie', age:'chaton', birth:'2026-04-15', gender:'♀', species:'Chat européen', color:'Tigré Blanc', urgent:false, fiv:false, soon:true, reserved:false, area:'Le Barp',
    photos:['ANIMAUX/Billie/Billie_1.jpg', 'ANIMAUX/Billie/Billie_2.jpg'],
    race:'Européen Tigré Blanc', desc:""},
-  {name:'Brume', age:'chaton', gender:'♀', species:'Chat européen', color:'Tigré Gris et Blanc', urgent:false, fiv:false, soon:false, reserved:false, area:'Le Barp',
-   photos:['ANIMAUX/Brume/Brume_1.jpg', 'ANIMAUX/Brume/Brume_2.jpg', 'ANIMAUX/Brume/Brume_3.jpg'],
-   race:'Européen Tigré Gris et Blanc', desc:"Brume a été trappée avec son frère Buzz (également à l'adoption) à Chantier mi-juillet.<Br><Br>C'est une chatte très discrète et prudente, qui observe beaucoup son environnement avant de se lancer.<Br><Br>Elle est douce et affectueuse, apprécie le contact et adore être calinée.<Br><Br>Elle a envie de jouer et de découvrir, mais reste encore un peu réservée, comme si elle se retenait par timidité.<Br><Br>Avec du temps et un environnement rassurant, elle devrait probablement s'épanouir davantage et laisser ressortir son côté joueur et espiègle.<Br><Br>"}
+  {name:'Bayley', age:'chaton', birth:'2026-04-15', gender:'♀', species:'Chat européen', color:'Noir', urgent:false, fiv:false, soon:false, reserved:true, area:'Le Barp',
+   photos:['ANIMAUX/Bayley/Bayley_1.jpg', 'ANIMAUX/Bayley/Bayley_2.jpg', 'ANIMAUX/Bayley/Bayley_3.jpg'],
+   race:'Européen Noir', desc:"Bayley est une adorable chatonne qui se révèle être une véritable machine à ronron.<Br><Br>Elle aime venir chercher les caresses mais n'ose pas encore venir se poser sur les humains<Br><Br>Très joueuse elle adore chasser ses souris en peluche et explorer toutes les pièces de la maison.<Br><Br>"}
 ];
 
 const missions = [
@@ -1324,6 +1325,23 @@ const genderLabels = {'♀':'Femelle ♀', '♂':'Mâle ♂'};
 
 function ageLabel(v){ return (ageLabels[v] || v).toLowerCase(); }
 
+/* Âge calculé à partir de la date de naissance estimée (champ birth).
+   Retourne '' si la date est absente, invalide ou dans le futur. */
+function computedAge(birth){
+  const m = String(birth || '').trim().match(/^(\d{4})(?:-(\d{1,2}))?(?:-(\d{1,2}))?$/);
+  if(!m) return '';
+  const bd = new Date(+m[1], (m[2] ? +m[2] : 1) - 1, m[3] ? +m[3] : 1);
+  const now = new Date();
+  if(isNaN(bd) || bd > now) return '';
+  let months = (now.getFullYear() - bd.getFullYear()) * 12 + (now.getMonth() - bd.getMonth());
+  if(now.getDate() < bd.getDate()) months--;
+  if(months < 0) return '';
+  if(months < 1) return "moins d'1 mois";
+  if(months < 24) return months + ' mois';
+  const y = Math.floor(months / 12);
+  return y + (y > 1 ? ' ans' : ' an');
+}
+
 /* Construit dynamiquement les options de chaque liste déroulante
    à partir des valeurs réellement présentes dans les fiches de chats. */
 function uniqueSorted(values){ return [...new Set(values)].filter(Boolean).sort((a,b) => a.localeCompare(b, 'fr')); }
@@ -1368,7 +1386,7 @@ function catCard(c){
     </div>
     <div class="cat-info">
       <div class="name">${c.name}</div>
-      <div class="meta">${c.gender} · ${c.race}${c.fiv ? ' · FIV/FeLV+' : ''}</div>
+      <div class="meta">${c.gender} · ${c.race}${computedAge(c.birth) ? ' · 🎂 ' + computedAge(c.birth) : ''}${c.fiv ? ' · FIV/FeLV+' : ''}</div>
       <div class="view">Voir la fiche →</div>
     </div>
   </article>`;
@@ -1547,6 +1565,7 @@ function openModal(name){
         <h2>${c.name}</h2>
         <div style="display:flex;flex-wrap:wrap;gap:7px;margin-top:12px">
           <span class="tag">${c.gender} ${ageLabel(c.age)}</span>
+          ${computedAge(c.birth) ? `<span class="tag">🎂 ${computedAge(c.birth)}</span>` : ''}
           <span class="tag">${c.race}</span>
           ${c.fiv ? '<span class="tag">FIV/FeLV+</span>' : ''}
           ${c.urgent ? '<span class="tag">🔴 Urgence</span>' : ''}
@@ -1767,7 +1786,7 @@ document.addEventListener('DOMContentLoaded', () => {
     animateCounter('counter-adoptes', cats.filter(c => c.soon).length);
     animateCounter('counter-benevole', 100, '%');
     animateCounter('counter-sterilises', 6);
-    animateCounter('counter-adoptes-total', 15);
+    animateCounter('counter-adoptes-total', 17);
     animateCounter('counter-famille', 8);
   }, 600);
 });
