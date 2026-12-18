@@ -1154,9 +1154,6 @@ const cats = [
   {name:'Azalee', age:'chaton', birth:'2025-06-01',gender:'♀', species:'Chat européen', color:'Brun', urgent:false, fiv:false, soon:true, reserved:false, area:'Le Barp',
    photos:['ANIMAUX/Azalee/Azalee_1.jpg','ANIMAUX/Azalee/Azalee_2.jpg'],
    race:'Européen Brun', desc:""},
-  {name:'Billie', age:'chaton', birth:'2026-04-15', gender:'♀', species:'Chat européen', color:'Tigré Blanc', urgent:false, fiv:false, soon:true, reserved:false, area:'Le Barp',
-   photos:['ANIMAUX/Billie/Billie_1.jpg', 'ANIMAUX/Billie/Billie_2.jpg'],
-   race:'Européen Tigré Blanc', desc:""},
   {name:'Bayley', age:'chaton', birth:'2026-04-15', gender:'♀', species:'Chat européen', color:'Noir', urgent:false, fiv:false, soon:false, reserved:true, area:'Le Barp',
    photos:['ANIMAUX/Bayley/Bayley_1.jpg', 'ANIMAUX/Bayley/Bayley_2.jpg', 'ANIMAUX/Bayley/Bayley_3.jpg'],
    race:'Européen Noir', desc:"Bayley est une adorable chatonne qui se révèle être une véritable machine à ronron.<Br><Br>Elle aime venir chercher les caresses mais n'ose pas encore venir se poser sur les humains<Br><Br>Très joueuse elle adore chasser ses souris en peluche et explorer toutes les pièces de la maison.<Br><Br>"}
@@ -1786,7 +1783,7 @@ document.addEventListener('DOMContentLoaded', () => {
     animateCounter('counter-adoptes', cats.filter(c => c.soon).length);
     animateCounter('counter-benevole', 100, '%');
     animateCounter('counter-sterilises', 6);
-    animateCounter('counter-adoptes-total', 17);
+    animateCounter('counter-adoptes-total', 18);
     animateCounter('counter-famille', 8);
   }, 600);
 });
